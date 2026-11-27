@@ -3,28 +3,25 @@
 // No network, no randomness: two runs give identical bytes.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// v6: the reader stands inside one warm scene (a late reader, a porch light,
-// a plate kept warm), short beats slow the reading, and the last lines turn
-// the page itself into the note left by the plate.
+// v7.1: v7 trimmed to the winners' length (<= 274 bytes, like feel-held #1),
+// same one warm scene, slow beat, and the wide closing image.
 const LINES = [
-  "The house is dark.",
+  "The house sleeps.",
   "You are still reading.",
   "",
-  "Someone left the porch light on for you,",
-  "and a plate under a cloth,",
-  "still warm.",
+  "The porch light is on.",
+  "A plate under a cloth, still warm.",
+  "A note:",
+  "You came the long way. Eat first.",
   "",
-  "A note by the plate,",
-  "in pencil:",
-  "You came the long way.",
-  "Eat first.",
-  "",
-  "You lift the cloth.",
   "Steam.",
-  "The kitchen clock.",
+  "A long while.",
+  "",
+  "The earth turns the house toward morning,",
+  "slow enough not to spill a thing.",
   "",
   "This is that note.",
-  "Thank you for the long way.",
+  "Thank you.",
 ];
 
 const TEXT = LINES.join("\n") + "\n";
